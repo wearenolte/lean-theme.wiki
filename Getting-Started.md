@@ -1,4 +1,4 @@
-> [Existing Project](#new-project)
+> [Existing Project](#existing-project)
 
 Use these instructions to set-up an exiting project which you are going to work on. 
 
