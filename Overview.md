@@ -1,5 +1,3 @@
-# Overview
-
 With LEAN Theme we aim to facilitate the development of a WordPress theme using the principles of [Atomic Design](http://bradfrost.com/blog/post/atomic-web-design/). The philosophy is to build your front-end once using [Pattern Lab](demo.patternlab.io) then reference the same code from WordPress.
 
 ## LEAN Overview Diagram
