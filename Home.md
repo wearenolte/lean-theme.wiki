@@ -8,7 +8,7 @@
 
 1. [Overview](https://github.com/moxie-lean/lean-theme/wiki/Overview)
 1. [Getting Started](https://github.com/moxie-lean/lean-theme/wiki/Getting-Started)
-1. [Pattern Structure](https://github.com/moxie-lean/lean-theme/wiki/Pattern-Structure)
+1. [Integrating Patterns](https://github.com/moxie-lean/lean-theme/wiki/Integrating-Patterns)
 1. [Theme Backend Structure](https://github.com/moxie-lean/lean-theme/wiki/Theme-Backend-Structure)
 
 ### API Documentation
